@@ -14,7 +14,7 @@ pipeline {
         stage('Run Python Program') {
             steps {
                 echo 'Executing Python program'
-                sh 'py hello.py'
+                sh 'python3 hello.py'
             }
         }
     }
